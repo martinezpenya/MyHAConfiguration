@@ -46,11 +46,15 @@ entity_config:
   #   name: "Impresora 3d"
   #   description: "Ender 3"
   #   display_categories: SMARTPLUG
-  # switch.sw03_8tree:
-  #   name: "Ordenador"
-  #   description: "Ordenador"
-  #   display_categories: SMARTPLUG
-  switch.Athom_01:
+  switch.sw03_8tree:
+    name: "Ordenador"
+    description: "Ordenador"
+    display_categories: SMARTPLUG
+  switch.blitzw0lf_6:
+    name: "Tele"
+    description: "Enchufe de la tele y la barra de sonido"
+    display_categories: SMARTPLUG
+  switch.sw02_8tree:
     name: "Microondas"
     description: "Microondas cocina"
     display_categories: SMARTPLUG
