@@ -55,7 +55,7 @@ input_number:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_5"
+  - name: "Impresora Laser"
     unique_id: "blitzw0lf_5"
     state_topic: "stat/BliTZW0lF_5/POWER"
     command_topic: "cmnd/BliTZW0lF_5/POWER"

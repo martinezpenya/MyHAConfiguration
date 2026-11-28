@@ -29,7 +29,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "Athom_03"
+  - name: "Tostadora Pan"
     unique_id: "athom_03"
     state_topic: "stat/Athom_03/POWER"
     command_topic: "cmnd/Athom_03/POWER"

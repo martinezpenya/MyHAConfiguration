@@ -30,7 +30,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "sw02_8tree"
+  - name: "Microondas"
     unique_id: "sw02_8tree"
     state_topic: "stat/sw02_8tree/POWER"
     command_topic: "cmnd/sw02_8tree/POWER"

@@ -29,7 +29,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_2"
+  - name: "Impresora 3d"
     unique_id: "blitzw0lf_2"
     state_topic: "stat/BliTZW0lF_2/POWER"
     command_topic: "cmnd/BliTZW0lF_2/POWER"

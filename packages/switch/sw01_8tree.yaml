@@ -30,7 +30,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "sw01_8tree"
+  - name: "HomeServer"
     unique_id: "sw01_8tree"
     state_topic: "stat/sw01_8tree/POWER"
     command_topic: "cmnd/sw01_8tree/POWER"

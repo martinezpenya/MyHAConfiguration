@@ -29,7 +29,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_4"
+  - name: "bw4_no_power_monitor"
     unique_id: "blitzw0lf_4"
     state_topic: "stat/BliTZW0lF_4/POWER"
     command_topic: "cmnd/BliTZW0lF_4/POWER"

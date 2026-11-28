@@ -55,7 +55,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_8"
+  - name: "Lavavajillas"
     unique_id: "blitzw0lf_8"
     state_topic: "stat/BliTZW0lF_8/POWER"
     command_topic: "cmnd/BliTZW0lF_8/POWER"

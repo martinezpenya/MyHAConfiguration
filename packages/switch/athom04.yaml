@@ -29,7 +29,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "Athom_04"
+  - name: "Athom 04 (libre)"
     unique_id: "athom_04"
     state_topic: "stat/Athom_04/POWER"
     command_topic: "cmnd/Athom_04/POWER"

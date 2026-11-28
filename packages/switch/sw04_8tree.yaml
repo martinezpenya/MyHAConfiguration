@@ -30,7 +30,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "sw04_8tree"
+  - name: "Volant"
     unique_id: "sw04_8tree"
     state_topic: "stat/sw04_8tree/POWER"
     command_topic: "cmnd/sw04_8tree/POWER"

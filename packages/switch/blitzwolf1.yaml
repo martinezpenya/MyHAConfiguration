@@ -29,7 +29,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_1"
+  - name: "Calentador"
     unique_id: "blitzw0lf_1"
     state_topic: "stat/BliTZW0lF_1/POWER"
     command_topic: "cmnd/BliTZW0lF_1/POWER"

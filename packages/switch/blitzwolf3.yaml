@@ -55,7 +55,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_3"
+  - name: "OrdenadorViejo"
     unique_id: "blitzw0lf_3"
     state_topic: "stat/BliTZW0lF_3/POWER"
     command_topic: "cmnd/BliTZW0lF_3/POWER"

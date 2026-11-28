@@ -55,7 +55,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_9"
+  - name: "Nevera"
     unique_id: "blitzw0lf_9"
     state_topic: "stat/BliTZW0lF_9/POWER"
     command_topic: "cmnd/BliTZW0lF_9/POWER"

@@ -55,7 +55,7 @@ homeassistant:
 
 mqtt:
   switch:
-  - name: "BliTZW0lF_6"
+  - name: "Tele"
     unique_id: "blitzw0lf_6"
     state_topic: "stat/BliTZW0lF_6/POWER"
     command_topic: "cmnd/BliTZW0lF_6/POWER"
