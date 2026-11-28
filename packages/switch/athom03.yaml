@@ -43,42 +43,42 @@ mqtt:
     icon: mdi:speedometer
 
   sensor:
-  - name: athom_03_totalstarttime
+  - name: "Last reset"
     unique_id: "athom_03_totalstarttime"
     state_topic: "tele/Athom_03/SENSOR"
     value_template: "{{ as_timestamp(strptime(value_json['ENERGY'].TotalStartTime, '%Y-%m-%dT%H:%M:%S%z', now())) | timestamp_custom('%d/%m/%Y %H:%M:%S' ) }}"
     unit_of_measurement: ""
     icon: mdi:update
     
-  - name: athom_03_total
+  - name: "kWh Total"
     unique_id: "athom_03_total"
     state_topic: "tele/Athom_03/SENSOR"
     value_template: "{{ value_json['ENERGY'].Total }}"
     unit_of_measurement: "kWh"
     icon: mdi:elevation-rise
   
-  - name: athom_03_today
+  - name: "kWh Today"
     unique_id: "athom_03_today"
     state_topic: "tele/Athom_03/SENSOR"
     value_template: "{{ value_json['ENERGY'].Today }}"
     unit_of_measurement: "kWh"  
     icon: mdi:elevation-rise
     
-  - name: athom_03_power
+  - name: "Power"
     unique_id: "athom_03_power"
     state_topic: "tele/Athom_03/SENSOR"
     value_template: "{{ value_json['ENERGY'].Power }}"
     unit_of_measurement: "W"
     icon: mdi:elevation-rise
 
-  - name: athom_03_voltage
+  - name: "Voltage"
     unique_id: "athom_03_voltage"
     state_topic: "tele/Athom_03/SENSOR"
     value_template: "{{ value_json['ENERGY'].Voltage }}"
     unit_of_measurement: "V"
     icon: mdi:current-ac
 
-  - name: athom_03_current
+  - name: "Current"
     unique_id: "athom_03_current"
     state_topic: "tele/Athom_03/SENSOR"
     value_template: "{{ value_json['ENERGY'].Current }}"

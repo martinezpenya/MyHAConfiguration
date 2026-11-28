@@ -1,7 +1,7 @@
 ##########################################
 ## Sonoff Basic 3 http://192.168.0./
 ##
-- name: "sonoffBasic_3"
+- name: "Hilo musical"
   unique_id: "sonoffbasic_3"
   state_topic: "stat/sonoffBasic_3/POWER"
   command_topic: "cmnd/sonoffBasic_3/POWER"

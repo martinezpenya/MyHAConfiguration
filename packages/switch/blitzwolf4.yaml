@@ -43,42 +43,42 @@ mqtt:
     icon: mdi:speedometer
 
   sensor:
-  - name: bw4_totalstarttime
+  - name: "Last reset"
     unique_id: "bw4_totalstarttime"
     state_topic: "tele/BliTZW0lF_4/SENSOR"
     value_template: "{{ as_timestamp(strptime(value_json['ENERGY'].TotalStartTime, '%Y-%m-%dT%H:%M:%S%z', now())) | timestamp_custom('%d/%m/%Y %H:%M:%S' ) }}"
     #unit_of_measurement: ""
     icon: mdi:update
     
-  - name: bw4_total
+  - name: "kWh Total"
     unique_id: "bw4_total"
     state_topic: "tele/BliTZW0lF_4/SENSOR"
     value_template: "{{ value_json['ENERGY'].Total }}"
     #unit_of_measurement: "kWh"
     icon: mdi:elevation-rise
   
-  - name: bw4_today
+  - name: "kWh Today"
     unique_id: "bw4_today"
     state_topic: "tele/BliTZW0lF_4/SENSOR"
     value_template: "{{ value_json['ENERGY'].Today }}"
     #unit_of_measurement: "kWh"  
     icon: mdi:elevation-rise
     
-  - name: bw4_power
+  - name: "Power"
     unique_id: "bw4_power"
     state_topic: "tele/BliTZW0lF_4/SENSOR"
     value_template: "{{ value_json['ENERGY'].Power }}"
     #unit_of_measurement: "W"
     icon: mdi:elevation-rise
 
-  - name: bw4_voltage
+  - name: "Voltage"
     unique_id: "bw4_voltage"
     state_topic: "tele/BliTZW0lF_4/SENSOR"
     value_template: "{{ value_json['ENERGY'].Voltage }}"
     #unit_of_measurement: "V"
     icon: mdi:current-ac
 
-  - name: bw4_current
+  - name: "Current"
     unique_id: "bw4_current"
     state_topic: "tele/BliTZW0lF_4/SENSOR"
     value_template: "{{ value_json['ENERGY'].Current }}"

@@ -2,7 +2,7 @@
 ## Sonoff s26 http://192.168.0.151/
 ## AmbiCorredor
 ##
-- name: "sonoffAmbiCorredor"
+- name: "Ambientador comedor"
   unique_id: "sonoffambicorredor"
   #friendly_name: "Ambi Corredor"
   state_topic: "stat/sonoffS26_1/POWER"
@@ -17,7 +17,7 @@
 ## Sonoff s26 http://192.168.0.152/
 ## Lampara Menjador
 ##
-- name: "sonoffS26_2"
+- name: "Lámpara comedor"
   unique_id: "sonoffs26_2"
   state_topic: "stat/sonoffS26_2/POWER"
   command_topic: "cmnd/sonoffS26_2/POWER"
@@ -31,7 +31,7 @@
 ## Sonoff s26 http://192.168.0.153/
 ## AmbiBany
 ##
-- name: "sonoffAmbiBany"
+- name: "Ambientador baño grande"
   unique_id: "sonoffambibany"
   state_topic: "stat/sonoffS26_3/POWER"
   command_topic: "cmnd/sonoffS26_3/POWER"

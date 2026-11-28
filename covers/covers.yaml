@@ -44,7 +44,7 @@
 
     
     #SOLUCIÓN OPTIMA?!
-    - name: "shutter_office"
+    - name: "Persiana despacho"
       unique_id: "shutter_office"
       qos: 1
       command_topic: "cmnd/shutter_office/tuyasend4"
@@ -78,7 +78,7 @@
     #   payload_not_available: "Offline"
 
 
-    - name: "shutter_dinner"
+    - name: "Persiana comedor"
       unique_id: "shutter_dinner"
       qos: 1
       command_topic: "cmnd/shutter_dinner/tuyasend4"
@@ -94,7 +94,7 @@
       payload_available: "Online"
       payload_not_available: "Offline"
 
-    - name: "shutter_sleep"
+    - name: "Persiana dormitorio"
       unique_id: "shutter_sleep"
       qos: 1
       command_topic: "cmnd/shutter_sleep/tuyasend4"
@@ -110,7 +110,7 @@
       payload_available: "Online"
       payload_not_available: "Offline"
 
-    - name: "shutter_room"
+    - name: "Persiana habitación"
       unique_id: "shutter_room"
       qos: 1
       command_topic: "cmnd/shutter_room/tuyasend4"
